@@ -1,0 +1,20 @@
+version: v2
+managed:
+  enabled: true
+plugins:
+  # Go code generation
+  - local: protoc-gen-go
+    out: gen/go
+    opt:
+      - paths=source_relative
+  # Ruby code generation (using protoc builtin)
+  - protoc_builtin: ruby
+    out: gen/ruby
+  # Java code generation (using protoc builtin)
+  - protoc_builtin: java
+    out: gen/java
+  # Documentation generation
+  - local: protoc-gen-doc
+    out: docs
+    opt:
+      - markdown,README.md
