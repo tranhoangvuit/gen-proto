@@ -58,12 +58,12 @@ public final class CategoryProto {
       "\001(\tR\002id\022\022\n\004name\030\002 \001(\tR\004name\022\024\n\005price\030\003 \001" +
       "(\002R\005price2h\n\017CategoryService\022U\n\014ListProd" +
       "ucts\022 .category.v1.ListProductsRequest\032!" +
-      ".category.v1.ListProductsResponse\"\000B\246\001\n\017" +
-      "com.category.v1B\rCategoryProtoP\001Z7github" +
-      ".com/your-org/micro/gen/go/category/v1;c" +
-      "ategoryv1\242\002\003CXX\252\002\013Category.V1\312\002\013Category" +
-      "\\V1\342\002\027Category\\V1\\GPBMetadata\352\002\014Category" +
-      "::V1b\006proto3"
+      ".category.v1.ListProductsResponse\"\000B\257\001\n\017" +
+      "com.category.v1B\rCategoryProtoP\001Z@github" +
+      ".com/tranhoangvuit/gen-proto/gen/go/cate" +
+      "gory/v1;categoryv1\242\002\003CXX\252\002\013Category.V1\312\002" +
+      "\013Category\\V1\342\002\027Category\\V1\\GPBMetadata\352\002" +
+      "\014Category::V1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

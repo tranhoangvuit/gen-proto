@@ -201,8 +201,8 @@ const file_category_v1_category_proto_rawDesc = "" +
 	"\x04name\x18\x02 \x01(\tR\x04name\x12\x14\n" +
 	"\x05price\x18\x03 \x01(\x02R\x05price2h\n" +
 	"\x0fCategoryService\x12U\n" +
-	"\fListProducts\x12 .category.v1.ListProductsRequest\x1a!.category.v1.ListProductsResponse\"\x00B\xa6\x01\n" +
-	"\x0fcom.category.v1B\rCategoryProtoP\x01Z7github.com/your-org/micro/gen/go/category/v1;categoryv1\xa2\x02\x03CXX\xaa\x02\vCategory.V1\xca\x02\vCategory\\V1\xe2\x02\x17Category\\V1\\GPBMetadata\xea\x02\fCategory::V1b\x06proto3"
+	"\fListProducts\x12 .category.v1.ListProductsRequest\x1a!.category.v1.ListProductsResponse\"\x00B\xaf\x01\n" +
+	"\x0fcom.category.v1B\rCategoryProtoP\x01Z@github.com/tranhoangvuit/gen-proto/gen/go/category/v1;categoryv1\xa2\x02\x03CXX\xaa\x02\vCategory.V1\xca\x02\vCategory\\V1\xe2\x02\x17Category\\V1\\GPBMetadata\xea\x02\fCategory::V1b\x06proto3"
 
 var (
 	file_category_v1_category_proto_rawDescOnce sync.Once

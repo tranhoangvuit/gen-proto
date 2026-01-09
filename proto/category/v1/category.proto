@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package category.v1;
 
-option go_package = "github.com/your-org/micro/gen/go/category/v1;categoryv1";
+option go_package = "github.com/tranhoangvuit/gen-proto/gen/go/category/v1;categoryv1";
 option ruby_package = "Category::V1";
 option java_package = "com.yourorg.micro.category.v1";
 option java_multiple_files = true;

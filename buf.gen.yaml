@@ -7,6 +7,11 @@ plugins:
     out: gen/go
     opt:
       - paths=source_relative
+  # Go gRPC code generation
+  - local: protoc-gen-go-grpc
+    out: gen/go
+    opt:
+      - paths=source_relative
   # Ruby code generation (using protoc builtin)
   - protoc_builtin: ruby
     out: gen/ruby
