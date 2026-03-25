@@ -1,0 +1,62 @@
+syntax = "proto3";
+
+package notification.v1;
+
+option go_package = "github.com/tranhoangvuit/gen-proto/gen/go/notification/v1;notificationv1";
+option java_multiple_files = true;
+option java_package = "com.yourorg.micro.notification.v1";
+option ruby_package = "Notification::V1";
+
+// NotificationService is an internal gRPC service for backend services
+// to send realtime notifications to connected clients.
+service NotificationService {
+  // PublishEvent sends a notification event to all subscribers of a resource.
+  rpc PublishEvent(PublishEventRequest) returns (PublishEventResponse) {}
+  // PublishBatchEvents sends multiple notification events at once.
+  rpc PublishBatchEvents(PublishBatchEventsRequest) returns (PublishBatchEventsResponse) {}
+}
+
+// EventType enumerates the kinds of mutations that can occur on a resource.
+enum EventType {
+  EVENT_TYPE_UNSPECIFIED = 0;
+  EVENT_TYPE_CREATED = 1;
+  EVENT_TYPE_UPDATED = 2;
+  EVENT_TYPE_DELETED = 3;
+}
+
+// ResourceType enumerates the domain resources that can emit notifications.
+enum ResourceType {
+  RESOURCE_TYPE_UNSPECIFIED = 0;
+  RESOURCE_TYPE_PRODUCT = 1;
+}
+
+// NotificationEvent represents a single change notification.
+message NotificationEvent {
+  // The type of resource that changed.
+  ResourceType resource_type = 1;
+  // The unique identifier of the resource that changed.
+  string resource_id = 2;
+  // The type of change that occurred.
+  EventType event_type = 3;
+}
+
+// PublishEventRequest represents a request to publish a single notification event.
+message PublishEventRequest {
+  // The notification event to publish.
+  NotificationEvent event = 1;
+}
+
+// PublishEventResponse represents a response to a publish event request.
+message PublishEventResponse {}
+
+// PublishBatchEventsRequest represents a request to publish multiple notification events.
+message PublishBatchEventsRequest {
+  // The notification events to publish.
+  repeated NotificationEvent events = 1;
+}
+
+// PublishBatchEventsResponse represents a response to a batch publish request.
+message PublishBatchEventsResponse {
+  // Number of events successfully published.
+  int32 published_count = 1;
+}

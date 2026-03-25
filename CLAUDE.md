@@ -25,6 +25,11 @@ make clean      # Remove generated files (deletes gen/ directory)
 - **Generated output**: `gen/` directory with subdirectories for each language (`gen/go/`, `gen/ruby/`, `gen/java/`)
 - **Documentation**: Auto-generated to `docs/README.md`
 
+### Services
+
+- **CategoryService** (`proto/category/v1/`) — Product catalog queries (ListProducts)
+- **NotificationService** (`proto/notification/v1/`) — Internal gRPC service for realtime notifications (PublishEvent, PublishBatchEvents). Used by gen-realtime.
+
 ### Buf Configuration
 
 - `buf.yaml`: Module configuration with STANDARD lint rules and FILE breaking change detection
